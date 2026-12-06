@@ -1,9 +1,9 @@
+import os
 import pandas as pd
 import time
 
-
-df = pd.read_csv("data/ai4i2020.csv") 
-
+base_dir = os.path.dirname(os.path.abspath(__file__))
+df = pd.read_csv(os.path.join(base_dir, "ai4i2020.csv"))
 
 sensor_cols = [
     "Air temperature [K]",
