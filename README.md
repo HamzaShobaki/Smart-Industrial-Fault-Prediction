@@ -39,7 +39,7 @@ Under stratified 5-fold cross-validation on imbalanced industrial sensor data, t
 
 ### ✅ Phase 2: Stream Simulation & Baseline Model (Current Phase)
 - **Live Stream Simulation (`stream.py`):** Replays industrial sensor readings row-by-row with a 0.5-second delay to simulate real-time IoT telemetry.
-- **Data Cleaning & Preprocessing (`base line_model.py`):** Verified zero missing/duplicate values, removed leakage columns, applied a 70/30 stratified split, and wrapped `StandardScaler` + `OneHotEncoder` inside a `scikit-learn` Pipeline.
+- **Data Cleaning & Preprocessing (`Base line_model 2.ipynb`):** Verified zero missing/duplicate values, removed leakage columns, applied a 70/30 stratified split, and wrapped `StandardScaler` + `OneHotEncoder` inside a `scikit-learn` Pipeline.
 - **Baseline Modeling & Evaluation:** Trained and compared regularized Logistic Regression (**Ridge L2** vs. **Lasso L1**) with `class_weight='balanced'` using **Stratified 5-Fold Cross-Validation**.
 
 #### 📈 Phase 2 Baseline Results
