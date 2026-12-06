@@ -55,17 +55,16 @@ Under stratified 5-fold cross-validation on imbalanced industrial sensor data, t
 
 ```text
 ├── data/
-│   └── ai4i2020.csv               # The main dataset
+│   └── ai4i2020.csv                     # The main dataset (10,000 rows)
 ├── notebooks/
-│   └── 01_EDA_and_Setup.ipynb     # Phase 1: Data exploration and initial setup
+│   ├── 01_EDA_and_Setup.ipynb           # Phase 1: Data exploration and initial setup
+│   └── Base line_model 2.ipynb          # Phase 2: Regularized Logistic Regression (Ridge vs. Lasso)
 ├── docs/
-│   └── Phase_1_Proposal.pdf       # Phase 1: Project Proposal Document
-│   └── Phase_2_Progress_Report.pdf  # Phase 2: Progress Report
-├── stream.py                        # Phase 2: Live sensor stream simulator
-├── Base line_model 2.ipynb              # Phase 2: Regularized Logistic Regression (Ridge vs. Lasso)
-├── requirements.txt                 # Project Python dependencies
+│   ├── Phase_1_Proposal.pdf             # Phase 1: Project Proposal Document
+│   └── Phase_2_Progress_Report.pdf      # Phase 2: Progress Report
+├── stream.py                            # Phase 2: Live sensor stream simulator
+├── requirements.txt                     # Project Python dependencies
 └── README.md
-
 ```
 
 ## 🛠️ Installation & Usage
@@ -80,7 +79,7 @@ pip install -r requirements.txt
 python stream.py
 ```
 
-3. **Run the Phase 2 baseline model (Ridge vs. Lasso with 5-Fold CV):**
+3. **Run the Phase 2 Base line model (Ridge vs. Lasso with 5-Fold CV):**
 ```bash
 jupyter notebook "Base line_model 2.ipynb"
 ```
