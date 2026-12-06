@@ -82,7 +82,7 @@ python stream.py
 
 3. **Run the Phase 2 baseline model (Ridge vs. Lasso with 5-Fold CV):**
 ```bash
-python "base line_model_2.py
+python base line_model_2.py
 ```
 
 
