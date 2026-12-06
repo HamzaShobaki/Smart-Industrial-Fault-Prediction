@@ -62,7 +62,7 @@ Under stratified 5-fold cross-validation on imbalanced industrial sensor data, t
 │   └── Phase_1_Proposal.pdf       # Phase 1: Project Proposal Document
 │   └── Phase_2_Progress_Report.pdf  # Phase 2: Progress Report
 ├── stream.py                        # Phase 2: Live sensor stream simulator
-├── base line_model.py               # Phase 2: Regularized Logistic Regression (Ridge vs. Lasso)
+├── base line_model_2.py               # Phase 2: Regularized Logistic Regression (Ridge vs. Lasso)
 ├── requirements.txt                 # Project Python dependencies
 └── README.md
 
@@ -82,7 +82,7 @@ python stream.py
 
 3. **Run the Phase 2 baseline model (Ridge vs. Lasso with 5-Fold CV):**
 ```bash
-python "base line_model 2.py"
+python "base line_model_2.py
 ```
 
 
