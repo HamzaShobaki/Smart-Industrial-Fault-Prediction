@@ -1,10 +1,10 @@
 import pandas as pd
 import time
 
-# تحميل البيانات
-df = pd.read_csv("data/ai4i2020.csv")  # عدّل المسار إذا كان الملف في نفس المجلد
 
-# الأعمدة التي تمثل قراءات الحساسات
+df = pd.read_csv("data/ai4i2020.csv") 
+
+
 sensor_cols = [
     "Air temperature [K]",
     "Process temperature [K]",
@@ -14,12 +14,11 @@ sensor_cols = [
     "Machine failure"
 ]
 
-print("Starting live industrial sensor stream simulator... (Press Ctrl+C to stop)\n")
+print("Starting live industrial sensor stream simulator \n")
 
 try:
-    for index, row in df[sensor_cols].head(20).iterrows():  # يعرض أول 20 قراءة للتجربة
-        reading = row.to_dict()
-        print(f"[Reading #{index + 1}] {reading}")
-        time.sleep(0.5)  # تأخير نصف ثانية لمحاكاة الحساس الحقيقي
+    for index, row in df[sensor_cols].iterrows():
+        print(f"[Reading #{index + 1}] {row.to_dict()}")
+        time.sleep(0.5) 
 except KeyboardInterrupt:
     print("\nStream stopped by user.")
